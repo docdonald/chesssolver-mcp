@@ -1,0 +1,23 @@
+{
+  "name": "chesssolver-mcp",
+  "version": "1.0.0",
+  "description": "Lightweight Streamable HTTP MCP server for chess FEN position analysis, best move recommendations, and board validation powered by chesssolver.org.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://chesssolver.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/docdonald/chesssolver-mcp.git"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/mcp.test.mjs"
+  },
+  "dependencies": {
+    "chess.js": "^1.1.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

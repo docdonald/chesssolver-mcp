@@ -1,0 +1,8 @@
+name = "chesssolver-mcp"
+main = "src/index.ts"
+compatibility_date = "2025-03-26"
+
+routes = [
+  { pattern = "chesssolver.org/mcp", zone_name = "chesssolver.org" },
+  { pattern = "chesssolver.org/.well-known/mcp.json", zone_name = "chesssolver.org" }
+]
