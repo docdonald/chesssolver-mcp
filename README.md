@@ -3,6 +3,7 @@
 A lightweight, stateless **Streamable HTTP** [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for chess FEN validation, position evaluation, and best-move recommendations, built for [chesssolver.org](https://chesssolver.org).
 
 - **Remote MCP Endpoint**: `https://chesssolver.org/mcp`
+- **Setup Guide & Documentation**: [https://chesssolver.org/mcp-server](https://chesssolver.org/mcp-server)
 - **Discovery Metadata**: `https://chesssolver.org/.well-known/mcp.json`
 - **Authentication**: None required (public, read-only)
 - **Interactive Board Visualizer**: Every tool response includes a direct `https://chesssolver.org/fen-solver#fen=...` link to inspect the position on an interactive Stockfish 19 NNUE board.
